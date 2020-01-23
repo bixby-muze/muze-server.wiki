@@ -5,12 +5,12 @@
 []()
 **[회원관리](https://github.com/Fluff-Project/Fluff_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%99%94%EB%A9%B4)**
 ```
-|__ 로그인
 |__ 로컬 회원가입
+|__로그인
 ```
 \
 []()
-**[영화 조회](https://github.com/Fluff-Project/Fluff_Server/wiki/%EC%B7%A8%ED%96%A5%EC%A1%B0%EC%82%AC)**
+**[영화 조회](https://github.com/Bixby-Muze/muze-server/wiki/%EC%98%81%ED%99%94)**
 ```
 |__ 영화 목록 조회
 |__ 영화 디테일 조회
